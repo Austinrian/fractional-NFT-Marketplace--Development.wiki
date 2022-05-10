@@ -1,4 +1,5 @@
 [Fractional NFT Marketplace Development Company](https://www.sellbitbuy.net/fractional-nft-marketplace-development)
+
 [Fractional NFT Marketplace Development](https://www.sellbitbuy.net/fractional-nft-marketplace-development) is developed with an intent to offer an exclusive NFT marketplace to exchange fractional NFTs at the cutting-edge features. [Fractional NFT Marketplace Development](https://www.sellbitbuy.net/fractional-nft-marketplace-development) differs from the original NFT marketplace that we see. In this Fractional NFT Marketplace, the fractions of divided NFTs are minted, sold, or exchanged by adding more liquidity to the marketplace. 
 
 It reduces the value of NFT and enhances the investment in NFTs much better than before. One who aims to build a Fractional NFT Marketplace can approach our team for [Fractional NFT Marketplace Development](https://www.sellbitbuy.net/fractional-nft-marketplace-development) Services & Solutions. 
